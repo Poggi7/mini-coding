@@ -1,0 +1,33 @@
+# .gitignore
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+*.env
+application-local.yml
+
+# Logs
+*.log
+logs/
+
+# AI
+.claude/
+.aider*
